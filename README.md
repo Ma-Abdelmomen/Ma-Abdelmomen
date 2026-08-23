@@ -127,11 +127,6 @@
 
 # 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MahmoudAhmed2003&theme=tokyonight" alt="GitHub Streak" />
-  
-  <br><br>
-
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MahmoudAhmed2003&theme=tokyonight&bg_color=1a1b26&color=70a5fd&line=7aa2f7&point=ffffff&hide_border=true" alt="GitHub Activity Graph" />
 </div>
 
