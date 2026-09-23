@@ -3,7 +3,7 @@
   
   <br><br>
   
-  <h1 align="center">🤝 Hi, I'm Mahmoud Ahmed</h1>
+  <h1 align="center">🤝 Hi, I'm Mahmoud AbdElmomen</h1>
   <h3 align="center">Mobile App Developer </h3>
   <p align="center"><i>"Code is like humor; when you have to explain it, it’s bad."</i><br><i>"Clean Code == Happy Life | Keep Coding, Keep Leading"</i></p>
 
@@ -127,7 +127,8 @@
 
 # 📊 GitHub Activity
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ma-Abdelmomen&theme=tokyonight&bg_color=1a1b26&color=70a5fd&line=7aa2f7&point=ffffff&hide_border=true" alt="GitHub Activity Graph" />
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ma-Abdelmomen&theme=tokyonight&hide_border=true&background=1a1b26" alt="GitHub Streak" />
 </div>
 
 <br>
