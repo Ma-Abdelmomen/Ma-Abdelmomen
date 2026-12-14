@@ -137,13 +137,30 @@
 
 # 🧩 Projects
 
+### 👥 **Basher – HR & Field Operations App**
+🔗 [App Store Link](https://apps.apple.com/app/basher/id6835464083)  
+- **Stack:** Flutter · ERPNext (Frappe) · Firebase · Location Services  
+- **Features:** Task & daily workflow tracking, employee HR management, real-time shift location tracking for field representatives  
+- **Architecture:** MVC + Cubit  
+
+---
+
+### 🩺 **D-Zone – Medical Tourism & Discount Coupons App**
+🔗 [App Store Link](https://apps.apple.com/eg/app/d-zone/id6816652090)  
+- **Stack:** Flutter · Firebase · REST APIs  
+- **Features:** Medical tourism in Egypt, discount coupons for hospitals, clinics, labs, restaurants, logistics, and healthcare services for international visitors  
+- **Architecture:** MVC + Cubit  
+
+---
+
 ### 💼 Sales Force – ERP Field Sales Solution
 
 * **Stack:** Flutter • Frappe / ERPNext (Backend) • Hive NoSQL (Offline DB)
 * **Features:** Offline & online data synchronization, field sales management, real-time stock & accounting updates, and automated sales reporting.
 * **Architecture:** Clean Architecture + BLoC (State Management)
 
-  
+---
+
 ### 🚕 **Blue Bird – Ride-Hailing App**
 🔗 [App Store Link](https://apps.apple.com/eg/app/blue-bird-%D8%A8%D9%84%D9%88-%D8%A8%D9%8A%D8%B1%D8%AF/id6753672241)  
 - **Stack:** Flutter · Firebase · Google Maps  
@@ -152,16 +169,7 @@
 
 ---
 
-### 🛒 **Rubino – E-Commerce App**
-🔗 [App Store Link](https://apps.apple.com/eg/app/rubino/id6748010351)  
-- **Stack:** Flutter · Bloc · Firebase · Online Payments  
-- **Features:** Products, cart, checkout, order tracking  
-- **Architecture:** MVC + Bloc  
-
----
-
 ### 🚗 **Auction My Car – Vehicle Auction Platform**
-🔗 [App Store Link](https://apps.apple.com/eg/app/my-car-auction-%D9%85%D8%B2%D8%A7%D8%AF-%D8%B9%D8%B1%D8%A8%D9%8A%D8%AA%D9%8A/id6746173993)  
 - **Stack:** Flutter · Bloc · Pusher · Firebase · Laravel  
 - **Features:** Live bidding, favorites, auction history, secure payments  
 - **Architecture:** MVVM + Bloc  
@@ -187,7 +195,6 @@
 ---
 
 ### 🐄 **AlTayeb AlHalal – Halal Meat & Sacrifice App**
-🔗 [App Store Link](https://apps.apple.com/eg/app/%D8%A7%D9%84%D8%B7%D9%8I%D8%A8-%D9%84%D9%84%D8%B0%D8%A8%D8%A7%D8%A6%D8%AD/id6746414107)  
 - **Stack:** Flutter · GetX · Firebase Auth · REST APIs  
 - **Features:** Social login, orders, offers, multiple payments  
 - **Architecture:** MVC + GetX  
